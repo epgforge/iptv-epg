@@ -1511,12 +1511,6 @@
     <icon src="https://s3.eu-central-2.wasabisys.com/vis/Pictures/MD100_Orhei_Vechi_Monastery_Moldova_1920x1080px.jpg" />
     <country>India</country>
   </programme>
-  <programme channel="145" start="20270103173734 +0530" stop="20270104053532 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>asd</language>
-  </programme>
   <programme channel="145" start="20270103181016 +0530" stop="20270103184259 +0530">
     <title lang="en">Sveti Juraj, Montenegro</title>
     <desc lang="en">Perast is an old town on the Bay of Kotor in Montenegro.</desc>
@@ -1525,6 +1519,12 @@
     <language>Hindi</language>
     <icon src="https://s3.eu-central-2.wasabisys.com/vis/Pictures/ME105_Sveti_Juraj_Montenegro_1920x1080.jpg" />
     <country>India</country>
+  </programme>
+  <programme channel="145" start="20270103181016 +0530" stop="20270104053532 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>asd</language>
   </programme>
   <programme channel="145" start="20270103184259 +0530" stop="20270103191541 +0530">
     <title lang="en">Skopje A Blend Of Heritage, North Macedonia</title>
@@ -2661,19 +2661,24 @@
     <category lang="en">GEC OTT</category>
     <language>Hindi</language>
   </programme>
+  <programme channel="312" start="20270103164252 +0530" stop="20270103182115 +0530">
+    <title lang="en">new/ep02</title>
+    <category lang="en">GEC OTT</category>
+    <language>Hindi</language>
+  </programme>
   <programme channel="312" start="20270103174252 +0530" stop="20270103182115 +0530">
     <title lang="en">new/ep02</title>
     <category lang="en">GEC OTT</category>
     <language>Hindi</language>
   </programme>
-  <programme channel="312" start="20270103174252 +0530" stop="20270104045838 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
+  <programme channel="312" start="20270103182115 +0530" stop="20270103192115 +0530">
+    <title lang="en">new/ep03</title>
     <category lang="en">GEC OTT</category>
     <language>Hindi</language>
   </programme>
-  <programme channel="312" start="20270103182115 +0530" stop="20270103192115 +0530">
-    <title lang="en">new/ep03</title>
+  <programme channel="312" start="20270103182115 +0530" stop="20270104045838 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">GEC OTT</category>
     <language>Hindi</language>
   </programme>
@@ -3447,18 +3452,18 @@
     <keyword>Excited</keyword>
     <language>English</language>
   </programme>
-  <programme channel="79" start="20270103174400 +0530" stop="20270104053500 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Kids</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="79" start="20270103175700 +0530" stop="20270103181000 +0530">
     <title lang="en">The pavo The peacock</title>
     <desc lang="en">A new lady bear, Bela, is in the jungle and Baloo is has fallen hard for her</desc>
     <category lang="en">Kids</category>
     <keyword>Excited</keyword>
     <language>English</language>
+  </programme>
+  <programme channel="79" start="20270103175700 +0530" stop="20270104054800 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Kids</category>
+    <language>Hindi</language>
   </programme>
   <programme channel="79" start="20270103181000 +0530" stop="20270103182300 +0530">
     <title lang="en">The Itchy Twitchy Kaa!</title>
@@ -3831,13 +3836,13 @@
     <keyword>Excited</keyword>
     <language>English</language>
   </programme>
-  <programme channel="265" start="20270103051108 +0530" stop="20270103174108 +0530">
+  <programme channel="265" start="20270103054108 +0530" stop="20270103061108 +0530">
     <title lang="en">638b53ff271f6073a48b8e4a</title>
     <desc lang="en">638b53ff271f6073a48b8e4a</desc>
     <category lang="en">Movies</category>
     <language>Hindi</language>
   </programme>
-  <programme channel="265" start="20270103054108 +0530" stop="20270103061108 +0530">
+  <programme channel="265" start="20270103054108 +0530" stop="20270103181108 +0530">
     <title lang="en">638b53ff271f6073a48b8e4a</title>
     <desc lang="en">638b53ff271f6073a48b8e4a</desc>
     <category lang="en">Movies</category>
@@ -3987,15 +3992,15 @@
     <category lang="en">Movies</category>
     <language>Hindi</language>
   </programme>
-  <programme channel="265" start="20270103174108 +0530" stop="20270104051008 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Movies</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="265" start="20270103181108 +0530" stop="20270103184108 +0530">
     <title lang="en">638b53ff271f6073a48b8e4a</title>
     <desc lang="en">638b53ff271f6073a48b8e4a</desc>
+    <category lang="en">Movies</category>
+    <language>Hindi</language>
+  </programme>
+  <programme channel="265" start="20270103181108 +0530" stop="20270104054008 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Movies</category>
     <language>Hindi</language>
   </programme>
@@ -6170,7 +6175,7 @@
     <icon src="https://axcxgqlbvhjy.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/PublicUploads/8ae88cc5-db27-11ee-a428-02001707795e/thumb/thumb_231d03e9-37bd-11ef-be86-02001715fdfd.png" />
     <country>India</country>
   </programme>
-  <programme channel="88" start="20270103175410 +0530" stop="20270104053505 +0530">
+  <programme channel="88" start="20270103175410 +0530" stop="20270104054237 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Sports</category>
@@ -7143,7 +7148,7 @@
     <icon src="https://dvvlqr1rtlak3.cloudfront.net/Aajtak/AajTak_1920x1080.png" />
     <country>India</country>
   </programme>
-  <programme channel="313" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="313" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
@@ -9450,7 +9455,7 @@
     <icon src="https://s3.us-central-1.wasabisys.com/coretv/Comedy%20Tadka/Batch%202/Thumbnails/DCEM.jpg" />
     <country>India</country>
   </programme>
-  <programme channel="126" start="20270103095924 +0530" stop="20270104053250 +0530">
+  <programme channel="126" start="20270103095924 +0530" stop="20270104054722 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Comedy</category>
@@ -12096,13 +12101,6 @@
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/TOLLY%20TV/IMAGES/Jhansi%20Rani.png" />
     <country>India</country>
   </programme>
-  <programme channel="129" start="20270103053516 +0530" stop="20270103095136 +0530">
-    <title lang="en">Jhansi Rani</title>
-    <desc lang="en">Jhansi Rani hunts a conman who tricked women, seeking justice for her sister.</desc>
-    <category lang="en">Entertainment</category>
-    <language>Telugu</language>
-    <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/TOLLY%20TV/IMAGES/Jhansi%20Rani.png" />
-  </programme>
   <programme channel="129" start="20270103054734 +0530" stop="20270103055952 +0530">
     <title lang="en">Jhansi Rani</title>
     <desc lang="en">Jhansi Rani hunts a conman who tricked women, seeking justice for her sister.</desc>
@@ -12111,6 +12109,13 @@
     <language>Hindi</language>
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/TOLLY%20TV/IMAGES/Jhansi%20Rani.png" />
     <country>India</country>
+  </programme>
+  <programme channel="129" start="20270103054734 +0530" stop="20270103095136 +0530">
+    <title lang="en">Jhansi Rani</title>
+    <desc lang="en">Jhansi Rani hunts a conman who tricked women, seeking justice for her sister.</desc>
+    <category lang="en">Entertainment</category>
+    <language>Telugu</language>
+    <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/TOLLY%20TV/IMAGES/Jhansi%20Rani.png" />
   </programme>
   <programme channel="129" start="20270103055952 +0530" stop="20270103061210 +0530">
     <title lang="en">Jhansi Rani</title>
@@ -12619,7 +12624,7 @@
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/TOLLY%20TV/IMAGES/Lavvandi%20Navvandi.png" />
     <country>India</country>
   </programme>
-  <programme channel="129" start="20270103170126 +0530" stop="20270103173820 +0530">
+  <programme channel="129" start="20270103170126 +0530" stop="20270103175039 +0530">
     <title lang="en">Lavvandi Navvandi</title>
     <desc lang="en">Two friends with the same name cause hilarious mix-ups with their girlfriends.</desc>
     <category lang="en">Entertainment</category>
@@ -12653,12 +12658,6 @@
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/TOLLY%20TV/IMAGES/Lavvandi%20Navvandi.png" />
     <country>India</country>
   </programme>
-  <programme channel="129" start="20270103173820 +0530" stop="20270104053416 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>Telugu</language>
-  </programme>
   <programme channel="129" start="20270103175039 +0530" stop="20270103180257 +0530">
     <title lang="en">Lavvandi Navvandi</title>
     <desc lang="en">Two friends with the same name cause hilarious mix-ups with their girlfriends.</desc>
@@ -12667,6 +12666,12 @@
     <language>Hindi</language>
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/TOLLY%20TV/IMAGES/Lavvandi%20Navvandi.png" />
     <country>India</country>
+  </programme>
+  <programme channel="129" start="20270103175039 +0530" stop="20270104054634 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>Telugu</language>
   </programme>
   <programme channel="129" start="20270103180257 +0530" stop="20270103181515 +0530">
     <title lang="en">Lavvandi Navvandi</title>
@@ -16006,7 +16011,7 @@
     <desc lang="en">The turbocharged three-litre flat-six in the new 911 GTS delivers 353 kW (480 PS). Maximum torque is 570 Nm, an increase of 20 Nm over its predecessor. Zero to 100 km/h takes just 3.3 seconds (911 Carrera 4 GTS: Fuel consumption combined (NEDC) 10.5 – 9.7 l/100 km, Fuel consumption combined (WLTP) 11.4 – 10.6 l/100 km, CO₂ emissions combined (NEDC) 240 – 222 g/km, CO₂ emissions combined (WLTP) 259 – 240 g/km) in the 911 Carrera 4 GTS Coupé with the eight-speed Porsche dual-clutch transmission (PDK): three tenths faster than its predecessor. A seven-speed manual transmission with a particularly short throw is available for all 911 GTS models as an alternative to the PDK.</desc>
     <category lang="en">Sports</category>
     <keyword>Excited</keyword>
-    <language>English</language>
+    <language>Hindi</language>
     <icon src="https://d1ci3apo8cxilc.cloudfront.net/AUTOMOTIONS-ENG-DASH/videos/posters/The%20new%20Porsche%20911%20GT3%20R%20-%20Design_en.png" />
     <country>India</country>
   </programme>
@@ -16015,7 +16020,7 @@
     <desc lang="en">The new model line’s assistance systems perfect ease of driving and safety. Included as standard in the ID. Buzz and ID. Buzz Cargo is the ‘Car2X’ local warning system, which utilises signals from other vehicles and the transport infrastructure to spot hazards in real time. Also included as standard: the ‘Front Assist’ emergency braking function and, in the MPV, the ‘Lane Assist’ lane-keeping assistant. With new software, new assistance functions are also making their way into the ID. family. Available as an option is ‘Travel Assist with swarm data’, which facilitates partially automated driving across the entire speed range and, for the first time, assisted lane-changing on the motorway. Also new: the ‘Memory Function’ for automated parking on a previously saved route.</desc>
     <category lang="en">Sports</category>
     <keyword>Excited</keyword>
-    <language>English</language>
+    <language>Hindi</language>
     <icon src="https://d1ci3apo8cxilc.cloudfront.net/AUTOMOTIONS-ENG-DASH/videos/posters/From%20concept%20vehicle%20to%20full-production%20ID.%20Buzz%20-%20How%20was%20the%20electric%20Microbus%20created_en.png" />
     <country>India</country>
   </programme>
@@ -16686,7 +16691,7 @@
     <icon src="https://d1ci3apo8cxilc.cloudfront.net/AUTOMOTIONS-ENG-DASH/videos/posters/Stellantis%20Spotlight%20March%2018,%202022_en.png" />
     <country>India</country>
   </programme>
-  <programme channel="144" start="20270103114724 +0530" stop="20270104053204 +0530">
+  <programme channel="144" start="20270103114724 +0530" stop="20270104054448 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Sports</category>
@@ -17185,12 +17190,6 @@
     <language>Hindi</language>
     <country>India</country>
   </programme>
-  <programme channel="78" start="20270103052206 +0530" stop="20270103054637 +0530">
-    <title lang="en">The Great Chumbalaya</title>
-    <desc lang="en">When peter and Tinkerbell return to Neverland with the Darlings, they discover that all of the inhabitants have vanished</desc>
-    <category lang="en">Kids</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="78" start="20270103054637 +0530" stop="20270103061018 +0530">
     <title lang="en">Too Late</title>
     <desc lang="en">As the tension between Arcana and Mekan reaches the point of no return due to the many defeats they have suffered, the paladins must return to the Southern Desert to free the corrupted spirit of the Dragon imprisoned in the Forsaken Temple. And as Mekan prepares his counteroffensive, the miasmas of corruption reach even tranquil Silveridhe.</desc>
@@ -17583,18 +17582,18 @@
     <keyword>Excited</keyword>
     <language>English</language>
   </programme>
-  <programme channel="78" start="20270103174543 +0530" stop="20270104052106 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Kids</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="78" start="20270103175106 +0530" stop="20270103180506 +0530">
     <title lang="en">The Trapped In The Forest</title>
     <desc lang="en">As Robin and his friends are crossing the forest, Tuck suddenly falls in a metal trap and it’s impossible to get him out!</desc>
     <category lang="en">Kids</category>
     <keyword>Excited</keyword>
     <language>English</language>
+  </programme>
+  <programme channel="78" start="20270103175106 +0530" stop="20270104054537 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Kids</category>
+    <language>Hindi</language>
   </programme>
   <programme channel="78" start="20270103180506 +0530" stop="20270103181032 +0530">
     <title lang="en">Race to the Finish</title>
@@ -18541,18 +18540,18 @@
     <language>English</language>
     <icon src="https://d3dpwvkv1y8pcn.cloudfront.net/Images/S3/WECAR/444_1790290.jpg" />
   </programme>
-  <programme channel="169" start="20270103174402 +0530" stop="20270104052736 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-  </programme>
   <programme channel="169" start="20270103181248 +0530" stop="20270103184118 +0530">
     <title lang="en">car history</title>
     <desc lang="en">In the first part of the Mercedes-Benz company history, we look at the history of Carl Benz, Gottlieb Daimler and Mercedes, from the first Patent-Motorwagen to the dream cars of the 1930s, the Mercedes 500K and the 770.</desc>
     <category lang="en">Entertainment</category>
     <language>English</language>
     <icon src="https://d3dpwvkv1y8pcn.cloudfront.net/Images/S3/WECAR/444_1790290.jpg" />
+  </programme>
+  <programme channel="169" start="20270103181248 +0530" stop="20270104052736 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="169" start="20270103184118 +0530" stop="20270103191039 +0530">
     <title lang="en">supercars</title>
@@ -18924,12 +18923,6 @@
     <icon src="https://d3w4n3hhseniak.cloudfront.net/file/thumbnail/a585086b-1946-4cfb-926f-29433862a475.jpg" />
     <country>Australia</country>
   </programme>
-  <programme channel="285" start="20270103051549 +0530" stop="20270103054232 +0530">
-    <title lang="en">the luxury travel show - s01:e12 - venice and northern ireland</title>
-    <desc lang="en">Venice, one of Europe’s most iconic and enchanting cities with its labyrinth of waterways and canals linking one hundred and eighteen separate islands. From Venetians to visitors, it’s the city where everyone oozes style. Then on to Northern Ireland, for a ghostly trail around a haunted hotel and a walk on the road to Winterfel, visiting some of the iconic locations featured HBO’s Games of Thrones series.</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-  </programme>
   <programme channel="285" start="20270103054232 +0530" stop="20270103060826 +0530">
     <title lang="en">alaska's ultimate bush pilots - s01:e05 - risky business</title>
     <desc lang="en">Pilot Peter Rosendahl combats gail force wind and choppy seas while taxiing a group of hunters to a floating lodge.</desc>
@@ -19077,18 +19070,18 @@
     <language>English</language>
     <icon src="https://cdn-images.watch4.com/1080/3/4591870-landscape.jpg" />
   </programme>
-  <programme channel="285" start="20270103174325 +0530" stop="20270104051449 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-  </programme>
   <programme channel="285" start="20270103181127 +0530" stop="20270103190358 +0530">
     <title lang="en">breakthrough - s01:e780 - voyage into the sun extended version</title>
     <desc lang="en">For the first time in history, NASA’s Parker Solar Probe has pierced the Sun’s corona and is orbiting above its surface. Scientists have a front-row seat to better understand the sun and predict huge solar eruptions that can cause serious damage when they hit Earth.</desc>
     <category lang="en">Entertainment</category>
     <language>English</language>
     <icon src="https://cdn-images.watch4.com/1080/3/4914622-landscape.jpg" />
+  </programme>
+  <programme channel="285" start="20270103181127 +0530" stop="20270104054132 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="285" start="20270103190358 +0530" stop="20270103193527 +0530">
     <title lang="en">the new frontier - s03:e02 - atmosphere</title>
@@ -19261,7 +19254,7 @@
     <category lang="en">Entertainment</category>
     <language>English</language>
   </programme>
-  <programme channel="257" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="257" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
@@ -21161,7 +21154,7 @@
     <category lang="en">Spiritual</category>
     <language>Hindi</language>
   </programme>
-  <programme channel="92" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="92" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
@@ -21229,12 +21222,6 @@
     <icon src="https://streaming002.muxip.com/file/thumbnail/1147ee25-fcff-4e5b-a442-2393a72055d5.png" />
     <country>Australia</country>
   </programme>
-  <programme channel="63" start="20270103173829 +0530" stop="20270104045259 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-  </programme>
   <programme channel="63" start="20270103192319 +0530" stop="20270103211124 +0530">
     <title lang="en">12 hours to live</title>
     <desc lang="en">18 year old Amy is kidnapped by a deranged gunman wanted for the murder of an FBI Agent and FBI Agent Megan is hot on his trail. When it's learned that Amy is a type-1 diabetic, Megan must once again confront the man who violently killed her partner to sa</desc>
@@ -21242,6 +21229,12 @@
     <language>English</language>
     <icon src="https://streaming002.muxip.com/file/thumbnail/be74e515-6dc8-4d07-8850-f2feb3dea621.png" />
     <country>Australia</country>
+  </programme>
+  <programme channel="63" start="20270103192319 +0530" stop="20270104045259 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="63" start="20270103211124 +0530" stop="20270103225858 +0530">
     <title lang="en">captive hearts</title>
@@ -21283,7 +21276,7 @@
     <icon src="https://streaming002.muxip.com/file/thumbnail/e245a280-6b4e-4db8-ab04-bfce9a048cc6.png" />
     <country>Australia</country>
   </programme>
-  <programme channel="97" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="97" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
@@ -22158,13 +22151,6 @@
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/THALAA%20TV/POSTER/Murugan%20Adimai.png" />
     <country>India</country>
   </programme>
-  <programme channel="128" start="20270103053337 +0530" stop="20270103084804 +0530">
-    <title lang="en">Murugan Adimai</title>
-    <desc lang="en">Valliammai, a devotee of Lord Karthikeya, marries Kandan; their son is fated to die at eight.</desc>
-    <category lang="en">Entertainment</category>
-    <language>Tamil</language>
-    <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/THALAA%20TV/POSTER/Murugan%20Adimai.png" />
-  </programme>
   <programme channel="128" start="20270103054556 +0530" stop="20270103055815 +0530">
     <title lang="en">Murugan Adimai</title>
     <desc lang="en">Valliammai, a devotee of Lord Karthikeya, marries Kandan; their son is fated to die at eight.</desc>
@@ -22173,6 +22159,13 @@
     <language>Hindi</language>
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/THALAA%20TV/POSTER/Murugan%20Adimai.png" />
     <country>India</country>
+  </programme>
+  <programme channel="128" start="20270103054556 +0530" stop="20270103084804 +0530">
+    <title lang="en">Murugan Adimai</title>
+    <desc lang="en">Valliammai, a devotee of Lord Karthikeya, marries Kandan; their son is fated to die at eight.</desc>
+    <category lang="en">Entertainment</category>
+    <language>Tamil</language>
+    <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/THALAA%20TV/POSTER/Murugan%20Adimai.png" />
   </programme>
   <programme channel="128" start="20270103055815 +0530" stop="20270103061033 +0530">
     <title lang="en">Murugan Adimai</title>
@@ -22548,7 +22541,7 @@
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/THALAA%20TV/POSTER/Raja%20Rani.png" />
     <country>India</country>
   </programme>
-  <programme channel="128" start="20270103142745 +0530" stop="20270103174445 +0530">
+  <programme channel="128" start="20270103142745 +0530" stop="20270103175532 +0530">
     <title lang="en">Raja Rani</title>
     <desc lang="en">Rani pretends to be rich to win actor Raja’s love, but Babu tries to ruin their relationship.</desc>
     <category lang="en">Entertainment</category>
@@ -22699,12 +22692,6 @@
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/THALAA%20TV/POSTER/Raja%20Rani.png" />
     <country>India</country>
   </programme>
-  <programme channel="128" start="20270103174445 +0530" stop="20270104053237 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>Tamil</language>
-  </programme>
   <programme channel="128" start="20270103175532 +0530" stop="20270103180750 +0530">
     <title lang="en">Idhaya Vaasal</title>
     <desc lang="en">Aravind falls for Vaani, but her parents’ disapproval sparks a fight for their love.</desc>
@@ -22713,6 +22700,12 @@
     <language>Hindi</language>
     <icon src="https://s3.ap-northeast-1.wasabisys.com/mask/THALAA%20TV/POSTER/Idhaya%20Vaasal.png" />
     <country>India</country>
+  </programme>
+  <programme channel="128" start="20270103175532 +0530" stop="20270104054456 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>Tamil</language>
   </programme>
   <programme channel="128" start="20270103180750 +0530" stop="20270103182009 +0530">
     <title lang="en">Idhaya Vaasal</title>
@@ -23284,15 +23277,9 @@
     <desc lang="en">A gangster makes moves to take over the Southside of Chicago, but the police are closing in as street violence escalates to devastating levels.</desc>
     <category lang="en">Entertainment</category>
     <keyword>Excited</keyword>
-    <language>Hindi</language>
+    <language>English</language>
     <icon src="https://s3.us-west-1.wasabisys.com/bgpics/City%20of%20Vultures%202/VOD/VOD/Vubiquity/City%20of%20Vultures%202_Vubiquity_1920x1080.jpg" />
     <country>India</country>
-  </programme>
-  <programme channel="138" start="20270103174513 +0530" stop="20270104045954 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
   </programme>
   <programme channel="138" start="20270103192843 +0530" stop="20270103211924 +0530">
     <title lang="en">A Cry From Within</title>
@@ -23302,6 +23289,12 @@
     <language>Hindi</language>
     <icon src="https://s3.us-west-1.wasabisys.com/bgpics/A%20Cry%20From%20Within/ACryFromWithin_Hero_1920x1080.jpg" />
     <country>India</country>
+  </programme>
+  <programme channel="138" start="20270103192843 +0530" stop="20270104045954 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="138" start="20270103211924 +0530" stop="20270103231322 +0530">
     <title lang="en">A Gun for Jennifer</title>
@@ -25923,12 +25916,6 @@
     <language>Hindi</language>
     <country>India</country>
   </programme>
-  <programme channel="171" start="20270103174218 +0530" stop="20270104053302 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment News</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="171" start="20270103174219 +0530" stop="20270103174319 +0530">
     <title lang="en">sanjay kapoor spotted</title>
     <desc lang="en">Filler</desc>
@@ -25968,6 +25955,12 @@
     <category lang="en">Entertainment News</category>
     <language>Hindi</language>
     <country>India</country>
+  </programme>
+  <programme channel="171" start="20270103174954 +0530" stop="20270104054515 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment News</category>
+    <language>Hindi</language>
   </programme>
   <programme channel="171" start="20270103175807 +0530" stop="20270103175907 +0530">
     <title lang="en">poonam pandey spotted</title>
@@ -27929,11 +27922,6 @@
     <language>Hindi</language>
     <country>India</country>
   </programme>
-  <programme channel="120" start="20270103050109 +0530" stop="20270103053726 +0530">
-    <title lang="en">episode hidden little known facts about sahara india subrata roy sahara scam</title>
-    <category lang="en">History</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="120" start="20270103053726 +0530" stop="20270103061447 +0530">
     <title lang="en">episode gupta empire history india s golden period gupta dynasty</title>
     <category lang="en">History</category>
@@ -28060,17 +28048,17 @@
     <language>English</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/airtel_metadata_images/120_landscape_feafd61e-0dad-4334-b320-c488fc3de5e2.jpg" />
   </programme>
-  <programme channel="120" start="20270103173855 +0530" stop="20270104050009 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">History</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="120" start="20270103181511 +0530" stop="20270103185232 +0530">
     <title lang="en">episode gupta empire history india s golden period gupta dynasty</title>
     <category lang="en">History</category>
     <language>English</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/airtel_metadata_images/120_landscape_feafd61e-0dad-4334-b320-c488fc3de5e2.jpg" />
+  </programme>
+  <programme channel="120" start="20270103181511 +0530" stop="20270104053626 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">History</category>
+    <language>Hindi</language>
   </programme>
   <programme channel="120" start="20270103185232 +0530" stop="20270103192740 +0530">
     <title lang="en">episode exploring the mysterious bhool bhulaiyaa in lucknow bara imambara</title>
@@ -29706,13 +29694,13 @@
     <language>Hindi</language>
     <country>India</country>
   </programme>
-  <programme channel="96" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="96" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
     <language>Assamese</language>
   </programme>
-  <programme channel="83" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="83" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
@@ -30652,7 +30640,7 @@
     <category lang="en">Entertainment</category>
     <language>Hindi</language>
   </programme>
-  <programme channel="251" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="251" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Kids</category>
@@ -31854,18 +31842,18 @@
     <icon src="https://streaming002.muxip.com/file/thumbnail/239f49e4-0261-4298-9637-d989d51540f1.jpg" />
     <country>Australia</country>
   </programme>
-  <programme channel="68" start="20270103174659 +0530" stop="20270104051727 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-  </programme>
   <programme channel="68" start="20270103181651 +0530" stop="20270103181751 +0530">
     <title lang="en">body intelligence trailer</title>
     <category lang="en">Entertainment</category>
     <language>English</language>
     <icon src="https://streaming002.muxip.com/file/thumbnail/61160846-0b40-459d-be10-d59227b77953.png" />
     <country>Australia</country>
+  </programme>
+  <programme channel="68" start="20270103181651 +0530" stop="20270104051727 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="68" start="20270103181751 +0530" stop="20270103190302 +0530">
     <title lang="en">twist - the heart - feel</title>
@@ -32308,7 +32296,7 @@
     <language>Hindi</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/airtel_metadata_images/80_landscape_9f1e95ca-06e1-43a6-9948-5430e74e91ac.jpg" />
   </programme>
-  <programme channel="91" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="91" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
@@ -32767,22 +32755,16 @@
     <desc lang="en">Learn how to design a peacock rangoli using scissor techniques and fine details.</desc>
     <category lang="en">Entertainment</category>
     <keyword>Excited</keyword>
-    <language>Hindi</language>
+    <language>English</language>
     <icon src="https://s3.us-central-1.wasabisys.com/coretv/DIY%20Art/DIY_Rangoli_Thumbnails/DIY_Rangoli_Dhanteras_rangoli_Diwali_special_rangoli_Lakshmi_poojan_rangoli_Diwali_rangoli_easy.mp4.06_21_23_10.Still001.jpg" />
     <country>India</country>
-  </programme>
-  <programme channel="127" start="20270103174128 +0530" stop="20270104051828 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
   </programme>
   <programme channel="127" start="20270103174914 +0530" stop="20270103183225 +0530">
     <title lang="en">Origami Rabbit</title>
     <desc lang="en">Create an easy origami paper rabbit with beginner-friendly folding steps.</desc>
     <category lang="en">Entertainment</category>
     <keyword>Excited</keyword>
-    <language>Hindi</language>
+    <language>English</language>
     <icon src="https://s3.us-central-1.wasabisys.com/coretv/DIY%20Art/Batch%202/Origami/thumbnail/DIY_Origami_Paper_Rabbit_Easy_-_How_to_make_origami.mp4.22_14_48_06.Still001.jpg" />
     <country>India</country>
   </programme>
@@ -32794,6 +32776,12 @@
     <language>Hindi</language>
     <icon src="https://s3.us-central-1.wasabisys.com/coretv/DIY%20Art/Batch%202/Rangoli/Thumbnail/DIY_Rangoli_Navaratri_special_rangoli_print_rangoli_for_Navratri_Chaniya_choli_print_rangoli.mp4.01_59_09_02.Still001.jpg" />
     <country>India</country>
+  </programme>
+  <programme channel="127" start="20270103183225 +0530" stop="20270104051828 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="127" start="20270103184502 +0530" stop="20270103185024 +0530">
     <title lang="en">Swastik Rangoli</title>
@@ -34380,22 +34368,15 @@
     <desc lang="en">Climber Adam Ondra, best in his field, is known for his fearless, record-breaking ascents. An intimate portrait explores his life beyond the headlines</desc>
     <category lang="en">Entertainment</category>
     <keyword>Excited</keyword>
-    <language>Hindi</language>
+    <language>English</language>
     <icon src="https://s3.eu-central-2.wasabisys.com/eyzmedia/Coming%20of%20Age/Cover/1972094000098973664-Image-16x9_Cover.jpg" />
     <country>India</country>
   </programme>
-  <programme channel="159" start="20270103174905 +0530" stop="20270104051702 +0530">
+  <programme channel="159" start="20270103192253 +0530" stop="20270104051702 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
     <language>English</language>
-  </programme>
-  <programme channel="160" start="20270103034951 +0530" stop="20270103053735 +0530">
-    <title lang="en">The Gulls</title>
-    <desc lang="en">Elza lives in a small town on the Caspian Sea. While her husband catches fish illegally, she dreams of breaking out of her small world.</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-    <icon src="https://s3.eu-central-2.wasabisys.com/eyzmedia/Next-Gen/1972094000070551119-Image-16x9_Cover.jpg" />
   </programme>
   <programme channel="160" start="20270103053735 +0530" stop="20270103075055 +0530">
     <title lang="en">Angels of Revolution</title>
@@ -34456,15 +34437,9 @@
     <desc lang="en">Hometowns, neighborhoods, community spirit, energy security and a lot of money are at stake here.</desc>
     <category lang="en">Entertainment</category>
     <keyword>Excited</keyword>
-    <language>Hindi</language>
+    <language>English</language>
     <icon src="https://s3.eu-central-2.wasabisys.com/eyzmedia/Next-Gen/1972094000084590001-Image-16x9_Cover.jpg" />
     <country>India</country>
-  </programme>
-  <programme channel="160" start="20270103174043 +0530" stop="20270104034851 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
   </programme>
   <programme channel="160" start="20270103181658 +0530" stop="20270103200611 +0530">
     <title lang="en">Gisela</title>
@@ -34474,6 +34449,12 @@
     <language>Hindi</language>
     <icon src="https://s3.eu-central-2.wasabisys.com/eyzmedia/Next-Gen/1972094000083531866-Image-16x9_Cover.jpg" />
     <country>India</country>
+  </programme>
+  <programme channel="160" start="20270103181658 +0530" stop="20270104053635 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="160" start="20270103200611 +0530" stop="20270103202842 +0530">
     <title lang="en">I Knew You Were My Kind</title>
@@ -35248,13 +35229,6 @@
     <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/63b84c7e583f8396/IN71110884_01_0000_Title_1920x2880.jpg" />
     <country>India</country>
   </programme>
-  <programme channel="235" start="20270103051540 +0530" stop="20270103113000 +0530">
-    <title lang="en">Animal Science</title>
-    <desc lang="en">Get ready to explore the animal kingdom’s ultimate speedsters, like the lightning-fast cheetah! Then, dive deep into the mysteries of animal intelligence with the brilliant dolphins and clever orangutans—where mind meets instinct in astonishing ways.</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/8430fc3ca6f69363/IN90110687_01_0000_Logo_1920x2880.jpg" />
-  </programme>
   <programme channel="235" start="20270103054235 +0530" stop="20270103060932 +0530">
     <title lang="en">Animal Science</title>
     <desc lang="en">Prepare to enter the world of nature’s ultimate hunters! Discover how silent-flying owls stalk their prey undetected and how leopards use incredible night vision to dominate the darkness.</desc>
@@ -35263,6 +35237,13 @@
     <language>English</language>
     <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/8430fc3ca6f69363/IN90110687_01_0000_Logo_1920x2880.jpg" />
     <country>India</country>
+  </programme>
+  <programme channel="235" start="20270103054235 +0530" stop="20270103113000 +0530">
+    <title lang="en">Animal Science</title>
+    <desc lang="en">Prepare to enter the world of nature’s ultimate hunters! Discover how silent-flying owls stalk their prey undetected and how leopards use incredible night vision to dominate the darkness.</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/8430fc3ca6f69363/IN90110687_01_0000_Logo_1920x2880.jpg" />
   </programme>
   <programme channel="235" start="20270103060932 +0530" stop="20270103063628 +0530">
     <title lang="en">Animal Science</title>
@@ -35487,6 +35468,13 @@
     <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/09ccb5be60db58f8/IN00008531_01_0000_Title_1920x2880.jpg" />
     <country>India</country>
   </programme>
+  <programme channel="235" start="20270103170539 +0530" stop="20270103181601 +0530">
+    <title lang="en">Race of Life</title>
+    <desc lang="en">Animals adapt for survival. Crocodiles, ancient and resilient, boast slow metabolism and efficient physiology. Sharks retain successful traits over time. Whales, from land to sea, evolve with echolocation and robust anatomy, ensuring survival.</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/09ccb5be60db58f8/IN00008531_01_0000_Title_1920x2880.jpg" />
+  </programme>
   <programme channel="235" start="20270103174103 +0530" stop="20270103181601 +0530">
     <title lang="en">Race of Life</title>
     <desc lang="en">Cheetahs race towards endangerment.Leopards thrive as opportunistic hunters.Lions reign atop the food chain. Snow leopards navigate treacherous terrain.Tigers persevere. Each big cat surviving maturity claims victory in life's relentless race.</desc>
@@ -35496,12 +35484,6 @@
     <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/09ccb5be60db58f8/IN00008531_01_0000_Title_1920x2880.jpg" />
     <country>India</country>
   </programme>
-  <programme channel="235" start="20270103174103 +0530" stop="20270104051440 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-  </programme>
   <programme channel="235" start="20270103181601 +0530" stop="20270103185113 +0530">
     <title lang="en">Race of Life</title>
     <desc lang="en">Deserts, harsh and arid, challenge life with scant rainfall. Desert animals adapt to conserve water, relying on food for hydration. They seek shade, burrow, or became nocturnal to survive extreme temperatures.</desc>
@@ -35510,6 +35492,12 @@
     <language>English</language>
     <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/09ccb5be60db58f8/IN00008531_01_0000_Title_1920x2880.jpg" />
     <country>India</country>
+  </programme>
+  <programme channel="235" start="20270103181601 +0530" stop="20270104054135 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="235" start="20270103185113 +0530" stop="20270103192619 +0530">
     <title lang="en">Race of Life</title>
@@ -35691,13 +35679,6 @@
     <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/ab9030b731e1a4da/IN00009329_01_0000_Logo_1920x2880.jpg" />
     <country>India</country>
   </programme>
-  <programme channel="236" start="20270103051653 +0530" stop="20270103054434 +0530">
-    <title lang="en">Our Auto Expert</title>
-    <desc lang="en">Nik explores the Mazda CX30 Turbo and Toyota 4Runner. He highlights the 2022 VW IDA and off-roads in the Hyundai Santa Cruz. Hopes are high for the Lexus LF-Z Concept Electric.</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/7af0b22fc5cfdbe6/IN00008544_01_0000_Title_1920x2880.jpg" />
-  </programme>
   <programme channel="236" start="20270103054434 +0530" stop="20270103063942 +0530">
     <title lang="en">Graveyard Carz</title>
     <desc lang="en">The crew looks back at their biggest SEMA builds, and offers a sneak peek at what's to come.</desc>
@@ -35870,12 +35851,6 @@
     <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/5a2ec6e90d99168e/TE00001534_01_0000_Logo_1920x2880.jpg" />
     <country>India</country>
   </programme>
-  <programme channel="236" start="20270103174924 +0530" stop="20270104051553 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>English</language>
-  </programme>
   <programme channel="236" start="20270103185042 +0530" stop="20270103195159 +0530">
     <title lang="en">Close Proximity</title>
     <desc lang="en">After a win in Texas, Matt Field and his team head to Irwindale, California with renewed hope and in high spirits.</desc>
@@ -35884,6 +35859,12 @@
     <language>English</language>
     <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg00861/asset_artifacts/image/fetch_media/5a2ec6e90d99168e/TE00001534_01_0000_Logo_1920x2880.jpg" />
     <country>India</country>
+  </programme>
+  <programme channel="236" start="20270103185042 +0530" stop="20270104054334 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>English</language>
   </programme>
   <programme channel="236" start="20270103195159 +0530" stop="20270103202027 +0530">
     <title lang="en">Muscle Cars of Texas</title>
@@ -36772,7 +36753,7 @@
     <category lang="en">Entertainment</category>
     <language>Gujarati</language>
   </programme>
-  <programme channel="284" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="284" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
@@ -37068,7 +37049,7 @@
     <language>English</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/airtel_metadata_images/288_landscape_7dae8e2e-aabc-4412-9418-7ba37f4c91d1.jpg" />
   </programme>
-  <programme channel="291" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="291" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Drama &amp; Series</category>
@@ -38875,12 +38856,6 @@
     <language>Punjabi</language>
     <country>India</country>
   </programme>
-  <programme channel="321" start="20270103051552 +0530" stop="20270103053811 +0530">
-    <title lang="en">operation jujupi movie part 1</title>
-    <desc lang="en">Now streaming Operation JuJuPi Movie Part 1 on IndieMa TV.</desc>
-    <category lang="en">Infotainment</category>
-    <language>Tamil</language>
-  </programme>
   <programme channel="321" start="20270103053811 +0530" stop="20270103053836 +0530">
     <title lang="en">indiema tv promo</title>
     <desc lang="en">Now streaming IndieMa Tv Promo on IndieMa TV.</desc>
@@ -39760,7 +39735,7 @@
     <language>English</language>
     <country>India</country>
   </programme>
-  <programme channel="321" start="20270103100015 +0530" stop="20270104051452 +0530">
+  <programme channel="321" start="20270103100015 +0530" stop="20270104053736 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Infotainment</category>
@@ -39931,16 +39906,16 @@
     <category lang="en">Entertainment</category>
     <language>Bengali</language>
   </programme>
-  <programme channel="323" start="20270103174703 +0530" stop="20270104053028 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="323" start="20270103181256 +0530" stop="20270103184324 +0530">
     <title lang="en">Kasturi</title>
     <category lang="en">Entertainment</category>
     <language>Bengali</language>
+  </programme>
+  <programme channel="323" start="20270103181256 +0530" stop="20270104054820 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>Hindi</language>
   </programme>
   <programme channel="323" start="20270103184324 +0530" stop="20270103190535 +0530">
     <title lang="en">Kittu Ki Indian Wedding 1</title>
@@ -45106,13 +45081,6 @@
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/zeebharat/5 MINUTE 50 KHABREN+ BEST OF YOUTH WIRE.png" />
     <country>India</country>
   </programme>
-  <programme channel="360" start="20270103052651 +0530" stop="20270103054547 +0530">
-    <title lang="en">Where the Highland Games Come Home - Banner Elk, NC</title>
-    <desc lang="en">Banner Elk, NC offers year-round outdoor activities and one of the largest Highland Games anywhere.</desc>
-    <category lang="en">Travel &amp; Lifestyle</category>
-    <language>English</language>
-    <icon src="https://images.frequency.com/video/originals/7470517207673901022/Texted/rectangle/16zk0kaxbna4u1i6ft0w7dw0k3.jpg" />
-  </programme>
   <programme channel="360" start="20270103054547 +0530" stop="20270103060554 +0530">
     <title lang="en">Where Lobster Is Always On the Menu - Rockland, ME</title>
     <desc lang="en">Seaside Rockland, Maine celebrates with its Lobster Festival: games, art, and the freshest lobster.</desc>
@@ -45393,12 +45361,6 @@
     <icon src="https://images.frequency.com/video/originals/7470224784431852282/Texted/rectangle/14ubf88gk0jadzjvmae38nmye.jpg" />
     <country>Canada</country>
   </programme>
-  <programme channel="360" start="20270103174741 +0530" stop="20270104052551 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Travel &amp; Lifestyle</category>
-    <language>English</language>
-  </programme>
   <programme channel="360" start="20270103180618 +0530" stop="20270103182722 +0530">
     <title lang="en">Home of the Hot Springs - Thermopolis, WY</title>
     <desc lang="en">A soak in one of the world's largest hot springs, earned through ranch work and dinosaur fossils.</desc>
@@ -45408,6 +45370,12 @@
     <language>English</language>
     <icon src="https://images.frequency.com/video/originals/7470361487167902254/Texted/rectangle/uj6d0eergob612zv3ih1egdjd.jpg" />
     <country>Canada</country>
+  </programme>
+  <programme channel="360" start="20270103180618 +0530" stop="20270104054447 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Travel &amp; Lifestyle</category>
+    <language>English</language>
   </programme>
   <programme channel="360" start="20270103182722 +0530" stop="20270103184852 +0530">
     <title lang="en">Pennsic Wars - Slippery Rock, PA</title>
@@ -46607,7 +46575,7 @@
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/e24/HOT%20HIT%20MUSIC.webp" />
     <country>India</country>
   </programme>
-  <programme channel="373" start="20270103153000 +0530" stop="20270103174000 +0530">
+  <programme channel="373" start="20270103153000 +0530" stop="20270103175000 +0530">
     <title lang="en">hot hit music</title>
     <desc lang="en">MUSIC PROGRAMMING</desc>
     <category lang="en">Entertainment</category>
@@ -46653,12 +46621,6 @@
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/e24/HOT%20HIT%20MUSIC.webp" />
     <country>India</country>
   </programme>
-  <programme channel="373" start="20270103174000 +0530" stop="20270104052900 +0530">
-    <title lang="en">Break</title>
-    <desc lang="en">There is no content to be displayed</desc>
-    <category lang="en">Entertainment</category>
-    <language>Hindi</language>
-  </programme>
   <programme channel="373" start="20270103175000 +0530" stop="20270103180000 +0530">
     <title lang="en">hot hit music</title>
     <desc lang="en">MUSIC PROGRAMMING</desc>
@@ -46666,6 +46628,12 @@
     <language>Hindi</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/e24/HOT%20HIT%20MUSIC.webp" />
     <country>India</country>
+  </programme>
+  <programme channel="373" start="20270103175000 +0530" stop="20270104052900 +0530">
+    <title lang="en">Break</title>
+    <desc lang="en">There is no content to be displayed</desc>
+    <category lang="en">Entertainment</category>
+    <language>Hindi</language>
   </programme>
   <programme channel="373" start="20270103180000 +0530" stop="20270103183000 +0530">
     <title lang="en">hot hit music</title>
@@ -47736,7 +47704,7 @@
     <desc lang="en">Prime Focus Repeat</desc>
     <category lang="en">Entertainment</category>
     <keyword>Exciting</keyword>
-    <language>Hindi</language>
+    <language>Punjabi</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/PrimeAsia/Filed%20Report.webp" />
     <country>India</country>
   </programme>
@@ -47748,12 +47716,6 @@
     <language>Punjabi</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/PrimeAsia/Filed%20Report.webp" />
     <country>India</country>
-  </programme>
-  <programme channel="381" start="20270103093000 +0530" stop="20270103103000 +0530">
-    <title lang="en">prime focus repeat</title>
-    <desc lang="en">Prime Focus Repeat</desc>
-    <category lang="en">Entertainment</category>
-    <language>Punjabi</language>
   </programme>
   <programme channel="381" start="20270103100000 +0530" stop="20270103103000 +0530">
     <title lang="en">bibiyaan di sath/ prime special report</title>
@@ -47769,7 +47731,7 @@
     <desc lang="en">Prime Focus Repeat</desc>
     <category lang="en">Entertainment</category>
     <keyword>Exciting</keyword>
-    <language>Hindi</language>
+    <language>Punjabi</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/PrimeAsia/Filed%20Report.webp" />
     <country>India</country>
   </programme>
@@ -47958,7 +47920,7 @@
     <desc lang="en">Prime Focus Repeat</desc>
     <category lang="en">Entertainment</category>
     <keyword>Exciting</keyword>
-    <language>Punjabi</language>
+    <language>Hindi</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/PrimeAsia/Filed%20Report.webp" />
     <country>India</country>
   </programme>
@@ -47971,12 +47933,18 @@
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/PrimeAsia/Filed%20Report.webp" />
     <country>India</country>
   </programme>
+  <programme channel="381" start="20270103153000 +0530" stop="20270103163000 +0530">
+    <title lang="en">prime focus repeat</title>
+    <desc lang="en">Prime Focus Repeat</desc>
+    <category lang="en">Entertainment</category>
+    <language>Punjabi</language>
+  </programme>
   <programme channel="381" start="20270103160000 +0530" stop="20270103163000 +0530">
     <title lang="en">prime focus repeat</title>
     <desc lang="en">Prime Focus Repeat</desc>
     <category lang="en">Entertainment</category>
     <keyword>Exciting</keyword>
-    <language>Punjabi</language>
+    <language>Hindi</language>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/PrimeAsia/Filed%20Report.webp" />
     <country>India</country>
   </programme>
@@ -48499,7 +48467,7 @@
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/Zingabad/MOVIE%20ALL%20GIRLS%20WEEKEND.webp" />
     <country>India</country>
   </programme>
-  <programme channel="383" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="383" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
@@ -48859,7 +48827,7 @@
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/optimized/NewsLeader/4PM%20UKBULLLIVE.webp" />
     <country>India</country>
   </programme>
-  <programme channel="385" start="20270103053717 +0530" stop="20270104053817 +0530">
+  <programme channel="385" start="20270103054943 +0530" stop="20270104055043 +0530">
     <title lang="en">Break</title>
     <desc lang="en">There is no content to be displayed</desc>
     <category lang="en">Entertainment</category>
